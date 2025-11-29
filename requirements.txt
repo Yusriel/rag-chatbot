@@ -1,0 +1,11 @@
+# requirements.txt
+
+# Google GenAI SDK dan Integrasi LlamaIndex
+google-genai
+llama-index
+llama-index-embeddings-google
+llama-index-vector-stores-chroma
+
+# Library tambahan
+pypdf              # Untuk membaca file PDF di folder 'docs'
+python-dotenv      # Untuk membaca GEMINI_API_KEY dari file .env
